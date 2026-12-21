@@ -5,7 +5,7 @@ purpose — the details are behind the links, read them as you need them.
 
 ## Project
 
-MUSTASK ("must task"), our own internal task tracker in the spirit of Jira,
+MUSTASK ("must task") — a task tracker in the spirit of Jira,
 ClickUp and Notion — work items, boards, backlogs. Greenfield development:
 
 - Backend: .NET 10, PostgreSQL, architecture — an Onion + Vertical Slice
